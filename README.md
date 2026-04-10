@@ -2,7 +2,9 @@
 
 ONNX model that scores an intent-based DEX solver (CoWSwap, UniswapX, 1inch Fusion, Bebop, Hashflow) on its probability of extracting MEV from the user instead of delivering honest price improvement. Built for intent protocols running solver auctions, dashboards monitoring solver competition, and users picking a trusted RFQ venue.
 
+- **Hub:** https://hub.opengradient.ai/models/NT_Kljxpd20dIof/intent-solver-honesty-score
 - **Release:** 1.00
+- **Model CID:** `FJKop_TJj8hee0zoohB8y5lHC_3ZnpBojOI4IwH8buE`
 - **Category:** Risk Models
 - **License:** MIT
 
